@@ -32,6 +32,12 @@ Android application that helps manage vaccination campaigns and allows citizens 
 - Submit feedback after vaccination
 - Help improve vaccination services
 
+### Chatbot Support
+- Simple chatbot to support users
+- Answer common questions about vaccination campaigns
+- Keyword-based chatbot implemented using if-else logic
+- Helps users find information faster
+
 ---
 
 # Clinic Features
@@ -84,6 +90,7 @@ Android application that helps manage vaccination campaigns and allows citizens 
 - Check-in using QR code
 - View registered campaigns
 - Submit feedback
+- Use chatbot for support
 
 ---
 
@@ -94,4 +101,5 @@ Android application that helps manage vaccination campaigns and allows citizens 
 - **Backend:** Firebase  
 - **Database:** Firestore / Realtime Database  
 - **Authentication:** Firebase Authentication  
-- **QR Code:** QR Code Scanner Integration
+- **QR Code:** QR Code Scanner Integration  
+- **Chatbot:** Rule-based chatbot (if-else, keyword matching)
